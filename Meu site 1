@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Sandy Potyrala</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #fff5f8;
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 20px;
+    }
+    header img {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      margin-top: 10px;
+    }
+    .descricao {
+      text-align: justify;
+      padding: 20px;
+      font-size: 18px;
+    }
+    .habilidades {
+      text-align: center;
+      font-size: 20px;
+      font-weight: bold;
+      margin: 20px 0;
+    }
+    h2 {
+      margin-left: 20px;
+      color: #b30059;
+    }
+    .projetos {
+      display: flex;
+      justify-content: space-around;
+      padding: 20px;
+      gap: 20px;
+    }
+    .projeto {
+      background-color: #ffcce0;
+      border-radius: 15px;
+      padding: 15px;
+      width: 30%;
+      text-align: center;
+      box-shadow: 2px 2px 8px rgba(0,0,0,0.2);
+    }
+    .projeto img {
+      width: 100%;
+      max-height: 180px;
+      object-fit: cover;
+      border-radius: 10px;
+    }
+    .projeto h3 {
+      margin-top: 10px;
+      color: #800040;
+    }
+    .projeto p {
+      text-align: justify;
+      font-size: 15px;
+    }
+    .contato {
+      margin: 30px 20px;
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Sandy Potyrala</h1>
+    <img src="https://i.pinimg.com/736x/3f/f4/f7/3ff4f757a2f4e2d17ad4ad2cb6b6dfc1.jpg" alt="Avatar">
+  </header>
+
+  <div class="descricao">
+    Sou Professora de Matemática. Ensino em Escola Estadual do Estado de São Paulo Matemática, Educação Financeira, Empreendedorismo, Programação e Orientação de Estudos - Matemática para estudantes do Ensino Fundamental e Médio.
+  </div>
+
+  <div class="habilidades">
+    Minhas habilidades: Ser uma ótima Professora!!!
+  </div>
+
+  <h2>Meus Projetos</h2>
+  <div class="projetos">
+    <div class="projeto">
+      <img src="https://bkpsitecpsnew.blob.core.windows.net/uploadsitecps/sites/1/2020/10/IMG_3183.jpg" alt="ETEC Itapetininga">
+      <h3>Formação Técnica</h3>
+      <p>Ensino Médio Completo Escola Técnica Estadual Professor Edson Galvão e Técnica em Eventos situada na cidade de Itapetininga - SP.</p>
+    </div>
+
+    <div class="projeto">
+      <img src="https://igce.rc.unesp.br/Home/Pos-Graduacao44/programasdepos/geocienciasemeioambiente/iconigce.png" alt="Unesp Rio Claro">
+      <h3>Formação Universitária</h3>
+      <p>Professora formada na Universidade Estadual Julio Mesquista Filho - Unesp Rio Claro em Licenciatura e Bacharelado de Matemática Plena.</p>
+    </div>
+
+    <div class="projeto">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQFSuWOgnjSiGwvpNwHQ3ngcd7K9UeJaIBrH2Wbqv9t6by1ANJq19YKEMNR6_X-wH2rjuQ&usqp=CAU" alt="EE Coronel Fernando Prestes">
+      <h3>Atuação Profissional</h3>
+      <p>Professora da unidade escolar E.E. PEI Coronel Fernando Prestes na cidade de Itapetininga/SP.</p>
+    </div>
+  </div>
+
+  <h2>Entre em Contato</h2>
+  <div class="contato">
+    📧 Email: sandy.potyrala@email.com <br>
+    📱 Telefone: (15) 99999-9999
+  </div>
+</body>
+</html>
